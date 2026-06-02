@@ -1,0 +1,8 @@
+## Interface: 40300
+## Title: |cff00ccff!CataclysmCompat|r
+## Notes: Compatibility shim restoring APIs removed/changed between 3.3.5a (WotLK) and 4.3.4 (Cataclysm) so legacy addons keep working.
+## Author: Arena.ai Agent Mode
+## Version: 1.0
+## DefaultState: enabled
+
+CataclysmCompat.lua
